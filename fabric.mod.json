@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "hidenikusar",
+  "version": "1.0.0",
+  "name": "Hide Nikusar",
+  "environment": "client",
+  "entrypoints": { "voicechat": ["hide.VoiceMute"] },
+  "mixins": ["hidenikusar.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11" }
+}

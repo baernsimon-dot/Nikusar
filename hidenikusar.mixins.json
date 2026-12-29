@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "hide.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["HidePlayerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
